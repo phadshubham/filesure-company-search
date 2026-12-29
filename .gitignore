@@ -1,0 +1,19 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+.vite/
+
+# Environment & credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & temporary files
+*.log
+*.local
+.DS_Store
+Thumbs.db
+
+# Local agent workspace templates
+.agent/
